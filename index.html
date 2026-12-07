@@ -1,13 +1,1043 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clinic Demo</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="ویزیت آنلاین پزشک متخصص با رزرو نوبت و پرداخت آنلاین. ابتدا شرح حال بدهید، تخصص مناسب را پیدا کنید و با تماس صوتی یا تصویری با پزشک صحبت کنید.">
+<link rel="canonical" href="__SITE_URL__/">
+<link rel="alternate" hreflang="fa-IR" href="__SITE_URL__/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="theme-color" content="#1b6fa8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🩺%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:locale" content="fa_IR">
+<meta property="og:site_name" content="[نام سایت]">
+<meta property="og:title" content="ویزیت آنلاین پزشک متخصص | نوبت و مشاوره آنلاین | [نام سایت]">
+<meta property="og:description" content="ویزیت آنلاین پزشک متخصص با رزرو نوبت و پرداخت آنلاین. ابتدا شرح حال بدهید، تخصص مناسب را پیدا کنید و با تماس صوتی یا تصویری با پزشک صحبت کنید.">
+<meta property="og:url" content="__SITE_URL__/"><meta property="og:image" content="__SITE_URL__/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "__SITE_URL__/#site",
+   "url": "__SITE_URL__/",
+   "name": "[نام سایت]",
+   "inLanguage": "fa-IR"
+  },
+  {
+   "@type": [
+    "MedicalBusiness"
+   ],
+   "@id": "__SITE_URL__/#doctor",
+   "name": "[نام سایت]",
+   "url": "__SITE_URL__/",
+   "description": "ویزیت آنلاین پزشک متخصص با رزرو نوبت و پرداخت آنلاین.",
+   "areaServed": {
+    "@type": "Country",
+    "name": "ایران"
+   },
+   "knowsAbout": [
+    "ویزیت آنلاین",
+    "پزشک عمومی",
+    "متخصص داخلی",
+    "قلب و عروق",
+    "کودکان",
+    "زنان و زایمان",
+    "پوست و مو",
+    "روانپزشکی"
+   ],
+   "availableLanguage": "fa"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ویزیت آنلاین برای چه مشکلاتی مناسب است؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "پیگیری بیماری‌های مزمن، تفسیر آزمایش، تنظیم دارو و بررسی علائم غیراورژانسی. برای علائم حاد، ویزیت حضوری لازم است."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "نسخه چگونه دریافت می‌شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "در صورت نیاز، نسخه پس از ویزیت برای شما ارسال می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "اگر از ویزیت راضی نبودم چه می‌شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "در صورت نارضایتی، هزینه ویزیت طبق شرایط سایت بازگردانده می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا گفتگوی من محرمانه است؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله، اطلاعات و گفتگوی شما فقط بین شما و پزشک باقی می‌ماند."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ویزیت آنلاین چقدر طول می‌کشد؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "زمان گفتگو بسته به نوع ویزیت و نیاز شما متفاوت است؛ قبل از ویزیت علائم و جواب آزمایش‌های اخیر را آماده کنید تا زمان بهتر استفاده شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "برای ویزیت آنلاین چه چیزهایی آماده کنم؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "فهرست داروهای مصرفی، جواب آزمایش‌های اخیر، سابقهٔ بیماری‌ها و سوال‌های خود را آماده کنید. برای تماس تصویری از اینترنت پایدار و محیط آرام استفاده کنید."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا ویزیت آنلاین جایگزین ویزیت حضوری است؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "برای پیگیری و مشاوره مناسب است، اما معاینهٔ فیزیکی ندارد. اگر پزشک لازم بداند، شما را برای ویزیت حضوری یا آزمایش و تصویربرداری راهنمایی می‌کند."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "چگونه ویزیت را بخرم و با دکتر تماس بگیرم؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "در سایت ثبت‌نام کنید، نوع ویزیت و زمان را انتخاب و پرداخت کنید؛ سپس از پنل کاربری خود با دکتر تماس صوتی یا تصویری برقرار کنید."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "serviceType": "ویزیت آنلاین پزشک متخصص",
+   "provider": {
+    "@id": "__SITE_URL__/#doctor"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "ایران"
+   },
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceType": "تماس صوتی و تصویری آنلاین"
+   }
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<title>ویزیت آنلاین پزشک متخصص | نوبت و مشاوره آنلاین | [نام سایت]</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#0b2545;--ink2:#41566e;--brand:#1b6fa8;--brand-d:#124f7a;--mint:#dff3ee;--mint-d:#0f9d82;--bg:#f6fafb;--card:#fff;--line:#dbe6ec;--alert:#c8402b;--on-brand:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e8f1f7;--ink2:#a7b9c9;--brand:#4aa3dc;--brand-d:#7bbbe8;--mint:#12332e;--mint-d:#3fcfae;--bg:#0b1620;--card:#122231;--line:#223649;--alert:#ff8a73;--on-brand:#06223a}}
+:root[data-theme="dark"]{--ink:#e8f1f7;--ink2:#a7b9c9;--brand:#4aa3dc;--brand-d:#7bbbe8;--mint:#12332e;--mint-d:#3fcfae;--bg:#0b1620;--card:#122231;--line:#223649;--alert:#ff8a73;--on-brand:#06223a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.rt{display:flex;align-items:center;gap:16px}.btn.sm{padding:8px 16px;font-size:14px}
+.logo{font-weight:800;font-size:19px;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--brand);display:grid;place-items:center}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;color:var(--ink2)}
+.nav ul a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 24px;border-radius:12px;background:var(--brand);color:var(--on-brand);transition:background .2s}
+.btn:hover{background:var(--brand-d);color:#fff}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:var(--on-brand)}
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.5;margin:0 0 16px;font-weight:800;letter-spacing:-.5px}
+.hero p{color:var(--ink2);font-size:18px;margin:0 0 28px;max-width:52ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--mint-d);font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px;margin-bottom:18px}
+.live b{width:9px;height:9px;border-radius:50%;background:var(--mint-d)}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:20px;position:relative}
+.doc .ph{aspect-ratio:4/4.4;border-radius:20px;background:linear-gradient(160deg,var(--mint),var(--card));display:grid;place-items:center;overflow:hidden}
+.doc .tag{position:absolute;inset-inline:36px;bottom:34px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.doc .tag strong{display:block;font-size:16px}
+.doc .tag span{color:var(--ink2)}
+.nezam{font-size:13px;color:var(--mint-d);font-weight:700}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 72px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.trust strong{display:block;font-size:26px;color:var(--brand);line-height:1.4}
+.trust span{color:var(--ink2);font-size:14px}
+.prose{max-width:780px}.prose p,.prose li{color:var(--ink2)}.prose h3{margin:22px 0 4px;font-size:19px}
+section{margin-bottom:84px}
+h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 8px;line-height:1.5}
+.sub{color:var(--ink2);margin:0 0 30px}
+.probs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.prob{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;text-align:right;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,transform .2s}
+.prob:hover,.prob[aria-pressed="true"]{border-color:var(--brand);transform:translateY(-3px)}
+.prob[aria-pressed="true"]{background:var(--mint)}
+.prob svg{width:38px;height:38px;margin-bottom:10px}
+.prob strong{display:block;font-size:17px}
+.prob span{font-size:13.5px;color:var(--ink2);line-height:1.7;display:block;margin-top:2px}
+.book{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.book aside{background:var(--brand);color:#fff;padding:36px 30px}
+:root:not([data-theme="light"]) .book aside{color:#fff}
+.book aside h2{color:#fff}
+.book aside p{opacity:.92}
+.book aside ul{padding:0;margin:24px 0 0;list-style:none;display:grid;gap:14px}
+.book aside li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.book aside li:before{content:"✓";background:rgba(255,255,255,.2);border-radius:50%;width:24px;height:24px;flex:none;display:grid;place-items:center;font-size:13px}
+form{padding:34px 30px;display:grid;gap:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label,.lbl{font-weight:700;font-size:14.5px;display:block;margin-bottom:6px}
+input[type=text],input[type=tel],select,textarea,input[type=date]{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:100px;resize:vertical}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.types label{margin:0;font-weight:500}
+.types input{position:absolute;opacity:0}
+.types span{display:block;text-align:center;border:1.5px solid var(--line);border-radius:12px;padding:12px 6px;cursor:pointer;font-size:14.5px;background:var(--bg)}
+.types b{display:block;color:var(--ink2);font-weight:400;font-size:12.5px}
+.types input:checked+span{border-color:var(--brand);background:var(--mint);font-weight:700}
+.types input:focus-visible+span{outline:3px solid var(--brand);outline-offset:2px}
+.slots{display:flex;gap:8px;flex-wrap:wrap}
+.slot{font:inherit;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;border-radius:10px;cursor:pointer}
+.slot[aria-pressed="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.done{display:none;background:var(--mint);color:var(--ink);border-radius:14px;padding:16px 18px;font-weight:500}
+.done.show{display:block}
+.err{color:var(--alert);font-size:14px;min-height:20px;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{border-top:3px solid var(--brand);padding-top:16px}
+.step:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--mint-d);font-weight:800;margin-bottom:10px}
+.step strong{display:block;font-size:17px}
+.step span{color:var(--ink2);font-size:14.5px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.rev .st{color:#f0a500;letter-spacing:2px}
+.rev p{margin:8px 0 14px}
+.rev small{color:var(--ink2)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--brand);font-size:22px;line-height:1.4}
+details[open] summary:after{content:"−"}
+details p{margin:0 0 16px;color:var(--ink2)}
+.emerg{background:var(--card);border:1.5px solid var(--alert);color:var(--ink);border-radius:16px;padding:14px 20px;display:flex;gap:10px;align-items:center;margin-bottom:60px;font-size:15px}
+.emerg b{color:var(--alert)}
+footer{background:var(--ink);color:#fff;padding:40px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+:root:not([data-theme="light"]) footer{background:#07101a}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14.5px;opacity:.95}
+footer h3{margin:0 0 6px;font-size:18px}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{inset-inline-start:8px}
+.live.off{background:var(--line);color:var(--ink2)}.live.off b{background:var(--ink2)}
+.cmp{width:100%;border-collapse:collapse;background:var(--card)}.cmp th,.cmp td{border:1px solid var(--line);padding:10px 14px;text-align:right}.cmp thead th{background:var(--mint)}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.topics article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}.topics h3{margin:0 0 4px;font-size:17px}.topics p{margin:0;color:var(--ink2);font-size:14.5px}.topics a{color:inherit}
+@media(max-width:700px){.topics{grid-template-columns:1fr}}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tool{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:12px;align-content:start}.tool h3{margin:0;font-size:18px}.res{margin:0;font-weight:700;min-height:24px}.res.bad{color:var(--alert)}
+.sticky{display:none;position:fixed;inset-inline:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}.sticky .btn{width:100%}
+@media(max-width:900px){.tools{grid-template-columns:1fr}}
+@media(max-width:700px){.sticky{display:block}body{padding-bottom:76px}}
+@media(max-width:900px){.nav ul{display:none}.hero,.book{grid-template-columns:1fr}.trust,.probs,.steps{grid-template-columns:repeat(2,1fr)}.revs{grid-template-columns:1fr}}
+@media(max-width:520px){.row{grid-template-columns:1fr}.trust,.probs,.steps{grid-template-columns:1fr}.types{grid-template-columns:1fr}.hero{padding-top:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#appv{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:grid;place-items:center;padding:16px;line-height:1.8}
+#appv .box,#inc .box,#callv .box{width:100%;max-width:460px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+#appv h1,#inc h1,#callv h1{font-size:22px;margin:0 0 6px}
+#appv h2,#inc h2,#callv h2{font-size:17px;margin:22px 0 8px}
+#appv p,#inc p,#callv p{color:var(--ink2);margin:0 0 14px}
+#appv a,#inc a,#callv a{color:var(--brand)}
+#appv input,#inc input,#callv input{width:100%;font:inherit;font-size:17px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);text-align:center;direction:ltr;margin-bottom:10px}
+#appv input.fa,#inc input.fa,#callv input.fa{direction:rtl;font-size:16px}
+#appv button,#inc button,#callv button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:12px 20px;cursor:pointer;background:var(--brand);color:#fff}
+#appv button.w,#inc button.w,#callv button.w{width:100%}
+#appv button.g,#inc button.g,#callv button.g{background:var(--green)}
+#appv button.r,#inc button.r,#callv button.r{background:var(--red)}
+#appv button.o,#inc button.o,#callv button.o{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+#appv :focus-visible,#inc :focus-visible,#callv :focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+#appv .tabs,#inc .tabs,#callv .tabs,#appv .dtabs,#inc .dtabs,#callv .dtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0}
+#appv .tabs button,#inc .tabs button,#callv .tabs button,#appv .dtabs button,#inc .dtabs button,#callv .dtabs button{background:var(--bg);color:var(--ink2);border:1.5px solid var(--line);padding:9px 4px;font-size:14px}
+#appv .tabs button.on,#inc .tabs button.on,#callv .tabs button.on,#appv .dtabs button.on,#inc .dtabs button.on,#callv .dtabs button.on{background:var(--mint);color:var(--ink);border-color:var(--brand)}
+#appv .err,#inc .err,#callv .err{color:var(--red);min-height:22px;margin:0 0 8px;font-size:14px}
+#appv .info,#inc .info,#callv .info{color:var(--green);font-weight:700;font-size:14px;margin:0 0 8px}
+#appv .hide,#inc .hide,#callv .hide{display:none!important}
+#appv .st,#inc .st,#callv .st{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--mint);color:var(--green);font-weight:700;font-size:14px;margin-bottom:10px}
+#appv .st.off,#inc .st.off,#callv .st.off{background:var(--line);color:var(--ink2)}
+#appv .banner,#inc .banner,#callv .banner{border-radius:12px;padding:10px 14px;margin-bottom:12px;font-weight:500;background:var(--mint)}
+#appv .banner.bad,#inc .banner.bad,#callv .banner.bad{background:transparent;border:1.5px solid var(--red);color:var(--red)}
+#appv .user,#inc .user,#callv .user{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+#appv .user span,#inc .user span,#callv .user span{direction:rtl;font-size:14px}
+#appv .user div,#inc .user div,#callv .user div{display:flex;gap:6px}
+#appv .user button,#inc .user button,#callv .user button{padding:8px 12px;font-size:14px}
+#appv .vrow,#inc .vrow,#callv .vrow{padding:10px 0;border-bottom:1px solid var(--line);display:grid;gap:2px;font-size:14px}
+#appv .vrow span,#inc .vrow span,#callv .vrow span,#appv .vrow em,#inc .vrow em,#callv .vrow em{color:var(--ink2)}
+#callv{position:fixed;inset:0;background:#000;z-index:10;display:grid;place-items:center}
+#remote{width:100%;height:100%;object-fit:cover}
+#local{position:absolute;top:16px;left:16px;width:110px;border-radius:12px;border:2px solid #fff;background:#222}
+#info{position:absolute;top:16px;inset-inline:0;text-align:center;color:#fff;font-weight:700;text-shadow:0 1px 4px #000}
+#ctl{position:absolute;bottom:calc(28px + env(safe-area-inset-bottom,0px));display:flex;gap:14px}
+#inc{position:fixed;inset-inline:16px;bottom:16px;max-width:440px;margin:auto;background:var(--card);border:2px solid var(--green);border-radius:18px;padding:18px;z-index:11;text-align:center}
+#inc div{display:flex;gap:10px;justify-content:center;margin-top:10px}
+#appv select,#inc select,#callv select,#appv textarea,#inc textarea,#callv textarea{width:100%;font:inherit;padding:10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin-bottom:8px}
+#appv .vcard,#inc .vcard,#callv .vcard{border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px;display:grid;gap:6px}
+#appv .vcard span,#inc .vcard span,#callv .vcard span{color:var(--ink2);font-size:14px}
+#appv .cd,#inc .cd,#callv .cd{margin:0;font-weight:700;color:var(--brand)}
+#appv .lbl2,#inc .lbl2,#callv .lbl2{margin:6px 0 0;font-size:14px}
+#appv .apps,#inc .apps,#callv .apps{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#appv .apps button,#inc .apps button,#callv .apps button{padding:8px 14px;font-size:14px}
+#appv .app,#inc .app,#callv .app{padding:7px 14px;border-radius:99px;border:1.5px solid var(--brand);text-decoration:none;font-size:14px;font-weight:700}
+#appv .aid,#inc .aid,#callv .aid{direction:ltr;font-size:14px;color:var(--ink2)}
+#appv .box.wide,#inc .box.wide,#callv .box.wide{max-width:760px}
+#appv .dtabs,#inc .dtabs,#callv .dtabs{grid-template-columns:repeat(3,1fr)}
+#appv .days,#inc .days,#callv .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:14px}
+#appv .day,#inc .day,#callv .day{padding:8px 0;font-size:15px;background:var(--bg);color:var(--ink);border:1.5px solid var(--line)}
+#appv .day small,#inc .day small,#callv .day small{display:block;font-size:11px;color:var(--ink2)}
+#appv .day.blk,#inc .day.blk,#callv .day.blk{background:var(--red);color:#fff;border-color:var(--red)}
+#appv .day.blk small,#inc .day.blk small,#callv .day.blk small{color:#fff}
+#appv .rv,#inc .rv,#callv .rv{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+#appv .rv p,#inc .rv p,#callv .rv p{margin:2px 0 8px}
+
+.hide{display:none!important}
+
+#appv,#inc,#callv{--red:var(--alert);--green:var(--mint-d)}
+#appv{position:fixed;inset:0;z-index:50;overflow:auto;display:none}
+#appv.open{display:grid}
+#appv #xclose{position:fixed;top:12px;inset-inline-start:12px;background:transparent;color:var(--ink);font-size:20px;padding:6px 12px}
+#callv{z-index:70}#inc{z-index:71}
+.ai{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+.ai-log{max-height:340px;overflow:auto;display:grid;gap:10px;margin:12px 0}
+.ai-m{padding:10px 14px;border-radius:14px;max-width:88%;white-space:pre-wrap}
+.ai-m.u{background:var(--mint);justify-self:start}.ai-m.b{background:var(--bg);border:1px solid var(--line);justify-self:end}
+.ai-row{display:flex;gap:8px}.ai-row input{flex:1}
+#appv .chatlog{height:300px;overflow:auto;display:grid;gap:8px;align-content:start;border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px}
+#appv .cm{padding:8px 12px;border-radius:12px;max-width:85%;white-space:pre-wrap;font-size:14px}
+#appv .cm.me{background:var(--mint);justify-self:start}#appv .cm.th{background:var(--bg);border:1px solid var(--line);justify-self:end}
+#appv .chatrow{display:flex;gap:8px}#appv .chatrow input{flex:1;margin:0}
+</style>
 </head>
 <body>
-  <script>
-    window.location.replace("index-edited.html");
-  </script>
+<a class="skip" href="#top">پرش به محتوا</a>
+<header><nav class="wrap nav" aria-label="منوی اصلی">
+<div class="rt"><a class="logo" href="#top"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i>دکتر سانی</a><a class="btn ghost sm" id="authBtn" href="#top" data-open="otp">ورود</a><a class="btn sm" id="regBtn" href="#top" data-open="otp">ثبت‌نام</a></div>
+<ul><li><a href="#problems">مشکل شما</a></li><li><a href="#how">نحوه ویزیت</a></li><li><a href="#tools">ابزارهای سلامت</a></li><li><a href="/magazine">مجله سلامت</a></li><li><a href="#reviews">نظرات بیماران</a></li><li><a href="#faq">سوالات متداول</a></li></ul>
+<a class="btn" href="#book">رزرو نوبت</a><button class="btn ghost sm" type="button" id="theme" aria-label="تغییر حالت روشن یا تاریک">🌓</button>
+</nav></header>
+
+<main id="top" class="wrap">
+<div class="hero">
+<div>
+<div class="live" id="live"><b></b><span id="live-t">رزرو آنلاین نوبت</span></div>
+<h1>ویزیت آنلاین پزشک متخصص، بدون معطلی و بدون رفت‌وآمد</h1>
+<p>مشکل‌تان را بگویید، زمان مناسب را انتخاب کنید و از خانه با پزشک متخصص گفتگو کنید. نسخه و راهنمایی درمانی را همان‌جا دریافت می‌کنید.</p>
+<div class="cta"><a class="btn" href="#book">رزرو ویزیت آنلاین</a><a class="btn ghost" href="#problems">مشکل من چیست؟</a><button class="btn ghost" type="button" id="share">اشتراک‌گذاری</button></div>
+</div>
+<div class="doc">
+<div class="ph"><svg viewBox="0 0 200 220" width="70%" aria-label="جای عکس پزشک"><circle cx="100" cy="70" r="38" fill="#1b6fa8" opacity=".18"/><circle cx="100" cy="66" r="26" fill="#1b6fa8" opacity=".5"/><path d="M40 210c0-46 26-74 60-74s60 28 60 74z" fill="#1b6fa8" opacity=".5"/><path d="M78 140c0 30 10 44 22 44s22-14 22-44" fill="none" stroke="#0f9d82" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="190" r="8" fill="#0f9d82"/></svg></div>
+<div class="tag"><div><strong>دکتر سانی</strong><span>متخصص بیماری‌های داخلی</span></div><div class="nezam">پروفایل نمایشی</div></div>
+</div>
+</div>
+
+<div class="trust">
+<div><strong>۲۴/۷</strong><span>ثبت نوبت در هر ساعت از شبانه‌روز</span></div>
+<div><strong>۱۰۰٪</strong><span>خصوصی و محرمانه بودن گفتگو</span></div>
+<div><strong>+[X] سال</strong><span>سابقه درمان بیماران</span></div>
+<div><strong>نسخه</strong><span>دریافت نسخه و پیگیری پس از ویزیت</span></div>
+</div>
+
+<section id="ai" class="hide" aria-labelledby="ai-h">
+<h2 id="ai-h">ابتدا شرح حال بدهید؛ تخصص مناسب را پیدا می‌کنیم</h2>
+<p class="sub">دستیار هوشمند چند سؤال می‌پرسد و تخصص مناسب را پیشنهاد می‌دهد. تشخیص پزشکی نیست؛ گفتگو برای پردازش به سرویس هوش مصنوعی ارسال می‌شود، پس نام و شماره وارد نکنید.</p>
+<div class="ai"><div class="ai-log" id="ai-log" aria-live="polite"></div>
+<div class="ai-row"><input type="text" id="ai-in" placeholder="مثلاً: سه روزه سردرد و تپش قلب دارم" aria-label="پیام شما"><button class="btn" type="button" id="ai-go">ارسال</button></div>
+<div id="ai-act" class="hide" style="margin-top:12px"></div></div></section>
+
+<section id="specialties" aria-labelledby="sp-h">
+<h2 id="sp-h">ویزیت آنلاین پزشک متخصص در رشته‌های مختلف</h2>
+<p class="sub">هر تخصص پس از آماده شدن پزشکش قابل رزرو می‌شود.</p>
+<div class="topics">
+<article><h3><a href="/visit/general">ویزیت آنلاین پزشک عمومی</a></h3><p>مشاورهٔ اولیه، سرماخوردگی، ضعف و بی‌حالی و راهنمایی برای مراجعهٔ تخصصی. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/internal">ویزیت آنلاین متخصص داخلی</a></h3><p>دیابت، فشار خون، تیروئید، چربی خون، گوارش و تفسیر آزمایش. <strong>قابل رزرو</strong></p></article>
+<article><h3><a href="/visit/cardiology">ویزیت آنلاین متخصص قلب و عروق</a></h3><p>تپش قلب، فشار خون و پیگیری بیماری‌های قلبی. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/pediatrics">ویزیت آنلاین متخصص کودکان</a></h3><p>مشاورهٔ رشد، تب و بیماری‌های شایع کودکان. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/gynecology">ویزیت آنلاین متخصص زنان و زایمان</a></h3><p>مشاورهٔ بارداری، قاعدگی و سلامت زنان. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/dermatology">ویزیت آنلاین متخصص پوست و مو</a></h3><p>آکنه، ریزش مو و بیماری‌های پوستی. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/psychiatry">ویزیت آنلاین روانپزشک</a></h3><p>اضطراب، افسردگی، استرس و اختلال خواب. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/neurology">ویزیت آنلاین متخصص مغز و اعصاب</a></h3><p>سردرد، سرگیجه و بیماری‌های عصبی. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/orthopedics">ویزیت آنلاین متخصص ارتوپدی</a></h3><p>درد مفاصل، کمردرد و مشکلات اسکلتی. <strong>به‌زودی</strong></p></article>
+<article><h3><a href="/visit/gastro">ویزیت آنلاین متخصص گوارش و کبد</a></h3><p>رفلاکس، نفخ، کبد چرب و بیماری‌های گوارشی. <strong>به‌زودی</strong></p></article>
+</div></section>
+
+<section id="problems">
+<h2>مشکل شما در کدام دسته است؟</h2>
+<p class="sub">روی موضوع مرتبط بزنید تا در فرم نوبت‌دهی انتخاب شود.</p>
+<div class="probs" id="probs"></div>
+</section>
+
+<section id="book">
+<h2>نوبت ویزیت آنلاین</h2>
+<p class="sub">ابتدا وارد حساب خود شوید. بعد از پرداخت، ویزیت فعال می‌شود و از پنل خود با دکتر تماس می‌گیرید.</p>
+<div class="book">
+<aside>
+<h2>چطور کار می‌کند؟</h2>
+<p>ویزیت آنلاین مناسب پیگیری بیماری‌های مزمن، تفسیر آزمایش و بررسی علائم غیراورژانسی است.</p>
+<ul><li>پرداخت امن آنلاین از درگاه بانکی</li><li>گفتگوی خصوصی با پزشک متخصص</li><li>دریافت نسخه و توصیه‌های بعد از ویزیت</li><li>امکان بازگشت وجه در صورت نارضایتی</li></ul>
+</aside>
+<form id="f" novalidate>
+<div class="row">
+<div><label for="n">نام و نام خانوادگی</label><input type="text" id="n" autocomplete="name"></div>
+<div><label for="p">شماره موبایل</label><input type="tel" id="p" inputmode="numeric" placeholder="۰۹۱۲۰۰۰۰۰۰۰" autocomplete="tel"></div>
+</div>
+<div><span class="lbl">نوع ویزیت</span>
+<div class="types">
+<label><input type="radio" name="t" value="phone" checked><span>تماس صوتی<b id="pr-phone">&nbsp;</b></span></label>
+<label><input type="radio" name="t" value="video"><span>تماس تصویری<b id="pr-video">&nbsp;</b></span></label>
+<label><input type="radio" name="t" value="chat"><span>گفتگوی پیامی<b id="pr-chat">&nbsp;</b></span></label>
+</div></div>
+<div><label for="sp">تخصص پزشک</label><select id="sp"></select></div>
+<div><label for="s">موضوع مشکل (اختیاری)</label><select id="s"></select></div>
+<div><label for="d">توضیح علائم (اختیاری)</label><textarea id="d" placeholder="از چه زمانی شروع شده؟ داروی مصرفی یا آزمایش اخیر دارید؟"></textarea></div>
+<div class="row">
+<div><label for="dt">تاریخ</label><input type="date" id="dt"><small id="dt-fa" style="color:var(--ink2)"></small></div>
+<div><span class="lbl">ساعت</span><div class="slots" id="slots"></div></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit">پرداخت و ثبت نوبت</button>
+<div class="done" id="done" role="status"></div>
+</form>
+</div>
+</section>
+
+<section id="tools" aria-labelledby="tools-h">
+<h2 id="tools-h">ابزارهای سلامت رایگان</h2>
+<p class="sub">راهنمای اولیه است و جایگزین تشخیص پزشک نیست.</p>
+<div class="tools">
+<div class="tool"><h3>پیشنهاد موضوع ویزیت از روی علائم</h3>
+<label for="sy-in">علائم خود را بنویسید</label>
+<textarea id="sy-in" placeholder="مثلاً: تشنگی زیاد، ادرار مکرر و خستگی"></textarea>
+<button class="btn" type="button" id="sy-go">پیشنهاد بده</button>
+<p class="res" id="sy-out" role="status"></p></div>
+<div class="tool"><h3>محاسبهٔ شاخص توده بدنی (BMI)</h3>
+<div class="row"><div><label for="bm-h">قد (سانتی‌متر)</label><input type="text" id="bm-h" inputmode="decimal"></div>
+<div><label for="bm-w">وزن (کیلوگرم)</label><input type="text" id="bm-w" inputmode="decimal"></div></div>
+<button class="btn" type="button" id="bm-go">محاسبه کن</button>
+<p class="res" id="bm-out" role="status"></p></div>
+<div class="tool"><h3>بررسی عدد فشار خون</h3>
+<div class="row"><div><label for="bp-s">فشار بالا (سیستول)</label><input type="text" id="bp-s" inputmode="numeric"></div>
+<div><label for="bp-d">فشار پایین (دیاستول)</label><input type="text" id="bp-d" inputmode="numeric"></div></div>
+<button class="btn" type="button" id="bp-go">بررسی کن</button>
+<p class="res" id="bp-out" role="status"></p></div>
+<div class="tool"><h3>تفسیر قند خون ناشتا</h3>
+<label for="fb-v">قند ناشتا (mg/dL)</label><input type="text" id="fb-v" inputmode="numeric">
+<button class="btn" type="button" id="fb-go">تفسیر کن</button>
+<p class="res" id="fb-out" role="status"></p></div>
+</div></section>
+
+<section id="topics" aria-labelledby="topics-h">
+<h2 id="topics-h">راهنمای موضوعات ویزیت داخلی</h2>
+<div class="topics">
+<article><h3>دیابت و قند خون</h3><p>پیگیری قند ناشتا و HbA1c، تنظیم دارو و راهنمایی تغذیه‌ای برای دیابت و پیش‌دیابت.</p></article>
+<article><h3>فشار خون و تپش قلب</h3><p>بررسی فشار خون بالا، سرگیجه و تپش قلب غیراورژانسی و تنظیم داروهای فشار.</p></article>
+<article><h3>تیروئید و غدد</h3><p>تفسیر آزمایش TSH، پیگیری کم‌کاری و پرکاری تیروئید و اختلالات هورمونی.</p></article>
+<article><h3>چربی خون و کبد چرب</h3><p>ارزیابی کلسترول و تری‌گلیسیرید و راهنمایی برای کنترل چربی خون و کبد چرب.</p></article>
+<article><h3>گوارش و معده</h3><p>رفلاکس، نفخ، درد معده و یبوست؛ بررسی علائم و تعیین آزمایش‌های لازم.</p></article>
+<article><h3>کلیه و مجاری ادراری</h3><p>تفسیر آزمایش کلیه و بررسی علائم ادراری غیراورژانسی.</p></article>
+<article><h3>تفسیر آزمایش</h3><p>توضیح جواب آزمایش خون و ادرار و تعیین قدم بعدی با زبان ساده.</p></article>
+<article><h3>چک‌آپ دوره‌ای</h3><p>برنامهٔ آزمایش‌های غربالگری متناسب با سن و سابقهٔ خانوادگی.</p></article>
+</div></section>
+
+<section id="magazine" aria-labelledby="mag-h">
+<h2 id="mag-h">مجله سلامت</h2>
+<p class="sub">مقالات آموزشی دربارهٔ بیماری‌های داخلی.</p>
+<div class="topics">
+<article><h3><a href="/magazine/diabetes-warning-signs">علائم هشدار دیابت و چه زمانی باید آزمایش داد</a></h3><p>تشنگی زیاد، ادرار مکرر و کاهش وزن بدون دلیل از نشانه‌های دیابت‌اند. بیاموزید چه زمانی آزمایش قند بدهید و چه زمانی به پزشک مراجعه کنید.</p></article>
+<article><h3><a href="/magazine/hypertension-home-measurement">فشار خون بالا: روش درست اندازه‌گیری در خانه</a></h3><p>فشار خون بالا اغلب بی‌علامت است. اندازه‌گیری درست در خانه و ثبت منظم نتایج به پزشک کمک می‌کند.</p></article>
+<article><h3><a href="/magazine/thyroid-symptoms-tsh">کم‌کاری و پرکاری تیروئید: علائم و آزمایش TSH</a></h3><p>خستگی، تغییر وزن و تپش قلب می‌تواند به تیروئید مربوط باشد. با علائم کم‌کاری و پرکاری و نقش آزمایش TSH آشنا شوید.</p></article>
+</div>
+<p><a href="/magazine">همهٔ مقالات</a></p></section>
+
+<section id="about" class="prose" aria-labelledby="about-h">
+<h2 id="about-h">درباره دکتر سانی، متخصص بیماری‌های داخلی</h2>
+<p>دکتر سانی متخصص بیماری‌های داخلی است و به پیگیری و درمان بیماری‌های شایع بزرگسالان می‌پردازد. با ویزیت آنلاین می‌توانید بدون رفت‌وآمد و انتظار در مطب، مشکل خود را مطرح کنید و راهنمایی تخصصی بگیرید.</p>
+<ul><li>مدرک تخصص: [دانشگاه و سال]</li><li>سابقهٔ فعالیت: [X] سال</li></ul>
+<h3>موضوعات ویزیت آنلاین داخلی</h3>
+<p>دیابت و کنترل قند خون، فشار خون بالا، کم‌کاری و پرکاری تیروئید، چربی خون و کبد چرب، مشکلات گوارشی مانند رفلاکس و درد معده، بیماری‌های کلیه و مجاری ادراری، تفسیر جواب آزمایش و چک‌آپ دوره‌ای.</p>
+<h3>چه زمانی ویزیت آنلاین کافی است؟</h3>
+<p>برای پیگیری بیماری‌های مزمن، تنظیم دارو، توضیح جواب آزمایش و علائم خفیف و غیراورژانسی، ویزیت آنلاین معمولاً مناسب است.</p>
+<h3>چه زمانی باید حضوری یا اورژانسی مراجعه کرد؟</h3>
+<p>درد قفسه سینه، تنگی نفس شدید، کاهش هوشیاری، خونریزی شدید یا ضعف ناگهانی یک سمت بدن نیاز به اقدام فوری دارد؛ در این موارد با ۱۱۵ تماس بگیرید. ویزیت آنلاین جایگزین معاینه حضوری نیست.</p>
+</section>
+
+<section id="how">
+<h2>مراحل ویزیت آنلاین</h2>
+<p class="sub">از ثبت نوبت تا دریافت نسخه، فقط چند دقیقه.</p>
+<div class="steps">
+<div class="step"><strong>موضوع را انتخاب کنید</strong><span>مشکل یا بیماری‌تان را از فهرست برگزینید.</span></div>
+<div class="step"><strong>زمان را رزرو کنید</strong><span>روز و ساعت دلخواه را انتخاب و پرداخت کنید.</span></div>
+<div class="step"><strong>با پزشک گفتگو کنید</strong><span>در زمان نوبت، به‌صورت متنی، تلفنی یا تصویری.</span></div>
+<div class="step"><strong>نسخه بگیرید</strong><span>نسخه و راهنمای درمان برای شما ارسال می‌شود.</span></div>
+</div>
+</section>
+
+<section id="reviews">
+<h2>نظر بیماران</h2>
+<p class="sub">نظرهای واقعی بیماران، پس از ویزیت و تایید دکتر نمایش داده می‌شود.</p>
+<div class="revs" id="revs"><p>هنوز نظری ثبت نشده است.</p></div>
+</section>
+
+<section id="compare" aria-labelledby="cmp-h">
+<h2 id="cmp-h">ویزیت آنلاین یا حضوری؟ کدام مناسب‌تر است</h2>
+<p class="sub">مقایسهٔ سریع برای انتخاب درست.</p>
+<div style="overflow-x:auto"><table class="cmp"><thead><tr><th></th><th>ویزیت آنلاین</th><th>ویزیت حضوری</th></tr></thead><tbody>
+<tr><th>رفت‌وآمد و انتظار</th><td>ندارد</td><td>دارد</td></tr>
+<tr><th>معاینهٔ فیزیکی</th><td>ندارد</td><td>دارد</td></tr>
+<tr><th>پیگیری بیماری مزمن و تفسیر آزمایش</th><td>مناسب</td><td>مناسب</td></tr>
+<tr><th>علائم حاد یا اورژانسی</th><td>مناسب نیست</td><td>لازم است (اورژانس: ۱۱۵)</td></tr>
+<tr><th>دسترسی از هر شهر</th><td>بله</td><td>خیر</td></tr>
+</tbody></table></div></section>
+
+<section id="faq">
+<h2>سوالات متداول</h2>
+<p class="sub"></p>
+<details><summary>ویزیت آنلاین برای چه مشکلاتی مناسب است؟</summary><p>پیگیری بیماری‌های مزمن، تفسیر آزمایش، تنظیم دارو و بررسی علائم غیراورژانسی. برای علائم حاد، ویزیت حضوری لازم است.</p></details>
+<details><summary>نسخه چگونه دریافت می‌شود؟</summary><p>در صورت نیاز، نسخه پس از ویزیت برای شما ارسال می‌شود.</p></details>
+<details><summary>اگر از ویزیت راضی نبودم چه می‌شود؟</summary><p>در صورت نارضایتی، هزینه ویزیت طبق شرایط سایت بازگردانده می‌شود.</p></details>
+<details><summary>آیا گفتگوی من محرمانه است؟</summary><p>بله، اطلاعات و گفتگوی شما فقط بین شما و پزشک باقی می‌ماند.</p></details>
+<details><summary>ویزیت آنلاین چقدر طول می‌کشد؟</summary><p>زمان گفتگو بسته به نوع ویزیت و نیاز شما متفاوت است؛ قبل از ویزیت علائم و جواب آزمایش‌های اخیر را آماده کنید تا زمان بهتر استفاده شود.</p></details>
+<details><summary>برای ویزیت آنلاین چه چیزهایی آماده کنم؟</summary><p>فهرست داروهای مصرفی، جواب آزمایش‌های اخیر، سابقهٔ بیماری‌ها و سوال‌های خود را آماده کنید. برای تماس تصویری از اینترنت پایدار و محیط آرام استفاده کنید.</p></details>
+<details><summary>آیا ویزیت آنلاین جایگزین ویزیت حضوری است؟</summary><p>برای پیگیری و مشاوره مناسب است، اما معاینهٔ فیزیکی ندارد. اگر پزشک لازم بداند، شما را برای ویزیت حضوری یا آزمایش و تصویربرداری راهنمایی می‌کند.</p></details>
+<details><summary>چگونه ویزیت را بخرم و با دکتر تماس بگیرم؟</summary><p>در سایت ثبت‌نام کنید، نوع ویزیت و زمان را انتخاب و پرداخت کنید؛ سپس از پنل کاربری خود با دکتر تماس صوتی یا تصویری برقرار کنید.</p></details>
+</section>
+
+<div class="emerg"><b>توجه:</b> در شرایط اورژانسی مانند درد قفسه سینه، تنگی نفس شدید یا کاهش هوشیاری، با ۱۱۵ تماس بگیرید.</div>
+</main>
+
+<footer><div class="wrap">
+<div><h3>دکتر سانی</h3>متخصص بیماری‌های داخلی<br></div>
+<div><h3>تماس</h3>تلفن: [شماره تماس]<br>ایمیل: [ایمیل]</div>
+<div><h3>ساعات پاسخگویی</h3>همه روزه، [ساعت کاری]</div>
+<div><h3>دسترسی سریع</h3><a href="#problems">موضوعات ویزیت</a><br><a href="#tools">ابزارهای سلامت</a><br><a href="#faq">سوالات متداول</a><br><a href="/magazine">مجله سلامت</a></div>
+</div></footer>
+<div class="sticky"><a class="btn" href="#book">رزرو ویزیت آنلاین</a></div>
+
+<div id="appv" role="dialog" aria-label="حساب کاربری"><button type="button" class="closeapp" id="xclose" aria-label="بستن">✕</button>
+<div class="box">
+  <section id="login">
+    <h1>حساب کاربری</h1>
+    <div class="tabs"><button data-m="pass" class="on">ورود با رمز</button><button data-m="otp">ورود با کد</button><button data-m="reg">ثبت‌نام</button></div>
+    <input id="name" class="fa hide" type="text" placeholder="نام و نام خانوادگی" autocomplete="name">
+    <input id="phone" type="tel" inputmode="numeric" placeholder="09xxxxxxxxx" autocomplete="tel">
+    <input id="pass" type="password" placeholder="رمز عبور (حداقل ۸ کاراکتر)" autocomplete="current-password">
+    <input id="code" class="hide" type="text" inputmode="numeric" maxlength="5" placeholder="کد ۵ رقمی" autocomplete="one-time-code">
+    <p class="info hide" id="dev"></p>
+    <p class="err" id="aerr" role="alert"></p>
+    <button class="w" id="go">ورود</button>
+    <p style="margin:14px 0 0;text-align:center"><a href="#top" class="closeapp">بازگشت به سایت</a></p>
+  </section>
+
+  <section id="lobby" class="hide">
+    <h1 id="who"></h1>
+    <div class="banner hide" id="pay"></div>
+    <span class="st off" id="st"></span>
+
+    <div id="patient" class="hide">
+      <p id="creds"></p>
+      <div id="myv"></div>
+      <button class="o w hide" id="followChat" type="button" style="margin-top:8px">گفتگوی پیامی با دکتر</button>
+      <p style="margin:12px 0 0"><a href="#book" class="closeapp">خرید ویزیت جدید</a></p>
+    </div>
+
+    <div id="doctor" class="hide">
+      <div class="dtabs"><button data-t="o" class="on">نوبت‌ها</button><button data-t="c">تقویم</button><button data-t="r">نظرات</button></div>
+      <div id="t-o"><h2>پیام‌ها</h2><div id="threads"></div><h2>بیماران آنلاین</h2><div id="list"></div><h2>ویزیت‌های خریداری‌شده</h2><div id="visits"></div></div>
+      <div id="t-c" class="hide"><p>روی هر روز بزنید تا غیرفعال (قرمز) یا دوباره فعال شود. بیماران نمی‌توانند در روزهای قرمز نوبت بگیرند.</p><div id="cal"></div></div>
+      <div id="t-r" class="hide"><p>نظرها پس از تایید شما در سایت نمایش داده می‌شوند.</p><div id="arevs"></div></div>
+    </div>
+
+    <div id="chatp" class="hide"><h2 id="chatT">گفتگو</h2><div id="chatlog" class="chatlog"></div>
+      <div class="chatrow"><input class="fa" id="chatin" type="text" placeholder="پیام خود را بنویسید" maxlength="1000" autocomplete="off"><button id="chatsend" type="button">ارسال</button></div>
+      <button class="o w" id="chatback" type="button" style="margin-top:8px">بازگشت</button></div>
+
+    <p class="err" id="err2" role="alert" style="margin-top:12px"></p>
+    <p style="margin:0 0 10px"><a href="#top" class="closeapp">بازگشت به سایت</a></p>
+    <button class="o w" id="out">خروج</button>
+  </section>
+</div>
+
+
+</div>
+<div id="inc" class="hide" role="alertdialog" aria-live="assertive"><strong id="incT"></strong>
+  <div><button class="g" id="acc">پاسخ</button><button class="r" id="rej">رد</button></div></div>
+
+<div id="callv" class="hide">
+  <video id="remote" autoplay playsinline></video>
+  <video id="local" autoplay playsinline muted></video>
+  <div id="info"></div>
+  <div id="ctl"><button class="o" id="mute" style="background:#fff">قطع صدا</button><button class="r" id="hang">پایان تماس</button></div>
+</div>
+
+<script>
+var P=[["دیابت و قند خون","کنترل قند، دارو و رژیم","M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"],
+["فشار خون و قلب","فشار بالا، تپش قلب","M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"],
+["تیروئید و غدد","کم‌کاری، پرکاری، هورمون‌ها","M7 8c0-3 2-4 5-4s5 1 5 4-2 5-5 5-5-2-5-5zM9 17c1 2 5 2 6 0"],
+["چربی خون و کبد چرب","کلسترول، تری‌گلیسیرید","M5 12c0-4 3-7 7-7s7 3 7 7-3 7-7 7-7-3-7-7zM9 12h6"],
+["گوارش و معده","درد معده، رفلاکس، نفخ","M9 3v6c0 3-3 3-3 7a5 5 0 0 0 10 0c0-5-4-4-4-8V3"],
+["کلیه و مجاری ادراری","آزمایش کلیه، عفونت","M8 4c-3 0-4 4-4 8s2 8 5 8c2 0 2-3 1-6s0-10-2-10zM16 4c3 0 4 4 4 8s-2 8-5 8"],
+["تفسیر آزمایش","بررسی جواب آزمایش‌ها","M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"],
+["چک‌آپ و سایر مشکلات","بررسی کلی سلامت","M12 5v14M5 12h14"]];
+var pr=document.getElementById("probs"),sel=document.getElementById("s");
+P.forEach(function(p,i){
+var b=document.createElement("button");b.type="button";b.className="prob";b.setAttribute("aria-pressed","false");
+b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+p[2]+'"/></svg><strong>'+p[0]+'</strong><span>'+p[1]+'</span>';
+b.onclick=function(){pick(i);document.getElementById("book").scrollIntoView({behavior:"smooth"})};
+pr.appendChild(b);
+var o=document.createElement("option");o.textContent=p[0];sel.appendChild(o)});
+function pick(i){sel.selectedIndex=i;[].forEach.call(pr.children,function(c,j){c.setAttribute("aria-pressed",j===i)})}
+sel.onchange=function(){pick(sel.selectedIndex)};
+var slotV="",sl=document.getElementById("slots");
+["۱۰:۰۰","۱۲:۰۰","۱۶:۰۰","۱۸:۰۰","۲۰:۰۰"].forEach(function(t){
+var b=document.createElement("button");b.type="button";b.className="slot";b.textContent=t;b.setAttribute("aria-pressed","false");
+b.onclick=function(){slotV=t;[].forEach.call(sl.children,function(c){c.setAttribute("aria-pressed",c===b)})};sl.appendChild(b)});
+var dt=document.getElementById("dt");dt.min=new Date().toISOString().slice(0,10);
+var ME=null;
+fetch("/api/me").then(function(r){return r.ok?r.json():null}).then(function(m){
+ME=m;
+if(m){var a=document.getElementById("authBtn");a.textContent=m.name;a.href="#top";document.getElementById("regBtn").style.display="none";
+var n=document.getElementById("n"),p=document.getElementById("p");n.value=m.name;p.value=m.phone;n.readOnly=true;p.readOnly=true}
+}).catch(function(){});
+fetch("/api/prices").then(function(r){return r.json()}).then(function(pr){
+["phone","video","chat"].forEach(function(k){document.getElementById("pr-"+k).textContent=Number(pr[k]).toLocaleString("fa-IR")+" تومان"})}).catch(function(){});
+document.getElementById("f").onsubmit=function(e){
+e.preventDefault();
+var er=document.getElementById("err"),dn=document.getElementById("done");dn.className="done";
+if(!ME){er.innerHTML='برای خرید ویزیت ابتدا <a href="#top" data-open="otp" style="text-decoration:underline">وارد شوید یا ثبت‌نام کنید</a>.';return}
+if(!dt.value||!slotV){er.textContent="تاریخ و ساعت ویزیت را انتخاب کنید.";return}
+er.textContent="";
+var btn=e.target.querySelector("button[type=submit]");btn.disabled=true;
+fetch("/api/visit/buy",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({type:document.querySelector("input[name=t]:checked").value,specialty:document.getElementById("sp").value,problem:sel.value,desc:document.getElementById("d").value,date:dt.value,slot:slotV})})
+.then(function(r){return r.json()}).then(function(j){if(j.url){location.href=j.url}else{er.textContent=j.error||"خطا در اتصال به درگاه";btn.disabled=false}})
+.catch(function(){er.textContent="خطا در ارتباط با سرور";btn.disabled=false})
+};
+(function(){
+var $=function(i){return document.getElementById(i)};
+function fx(t){return String(t).replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/\u200c/g," ").replace(/[٫,]/g,".").replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)})}
+var RED=["درد قفسه","تنگی نفس","نفس نمی","بیهوش","از حال رفت","خون در مدفوع","استفراغ خون","خونریزی شدید","ضعف ناگهانی","یک طرف بدن","تشنج"];
+var KW=[["قند","دیابت","تشنگی","پرادراری","ادرار زیاد","کاهش وزن"],["فشار","تپش","سرگیجه","سردرد"],["تیروئید","خستگی","ریزش مو","گرگرفتگی","عرق"],["چربی","کلسترول","کبد"],["معده","نفخ","رفلاکس","سوزش سر دل","دل درد","یبوست","اسهال","تهوع"],["کلیه","سوزش ادرار","عفونت ادرار","سنگ کلیه"],["آزمایش","جواب"]];
+$("sy-go").onclick=function(){
+var t=fx($("sy-in").value),o=$("sy-out");o.className="res";o.replaceChildren();
+if(t.trim().length<3){o.textContent="علائم خود را بنویسید.";return}
+if(RED.some(function(k){return t.indexOf(k)>-1})){o.className="res bad";o.textContent="این علائم می‌تواند اورژانسی باشد. فوراً با ۱۱۵ تماس بگیرید یا به نزدیک‌ترین اورژانس مراجعه کنید.";return}
+var best=-1,top=0;KW.forEach(function(ks,i){var n=ks.filter(function(k){return t.indexOf(k)>-1}).length;if(n>top){top=n;best=i}});
+if(best<0){o.textContent="برای پیشنهاد دقیق‌تر، علائم را کامل‌تر بنویسید یا موضوع «چک‌آپ و سایر مشکلات» را انتخاب کنید.";return}
+o.append(document.createTextNode("پیشنهاد ما: «"+P[best][0]+"» "));
+var b=document.createElement("button");b.type="button";b.className="btn sm";b.textContent="رزرو برای این موضوع";
+b.onclick=function(){pick(best);$("book").scrollIntoView({behavior:"smooth"})};o.append(b)};
+$("bm-go").onclick=function(){
+var h=parseFloat(fx($("bm-h").value))/100,w=parseFloat(fx($("bm-w").value)),o=$("bm-out");o.className="res";
+if(!(h>=1&&h<=2.3&&w>=20&&w<=300)){o.className="res bad";o.textContent="قد (۱۰۰ تا ۲۳۰ سانتی‌متر) و وزن (۲۰ تا ۳۰۰ کیلوگرم) را درست وارد کنید.";return}
+var b=w/(h*h),c=b<18.5?"کمبود وزن":b<25?"محدودهٔ طبیعی":b<30?"اضافه‌وزن":"چاقی";
+o.textContent="BMI شما "+b.toLocaleString("fa-IR",{maximumFractionDigits:1})+" است ("+c+"). این عدد به‌تنهایی تشخیص نیست؛ برای ارزیابی دقیق با پزشک مشورت کنید."};
+})();
+(function(){
+var $=function(i){return document.getElementById(i)};
+function fx(t){return String(t).replace(/[٫,]/g,".").replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)})}
+function fa(n){return n.toLocaleString("fa-IR")}
+$("bp-go").onclick=function(){
+var s=parseFloat(fx($("bp-s").value)),d=parseFloat(fx($("bp-d").value)),o=$("bp-out"),c,bad=false;o.className="res";
+if(!(s>=60&&s<=300&&d>=30&&d<=200&&s>d)){o.className="res bad";o.textContent="اعداد را درست وارد کنید (مثلاً ۱۲۰ و ۸۰).";return}
+if(s>180||d>120){c="خیلی بالا. اگر درد قفسه سینه، تنگی نفس، سردرد شدید یا ضعف یک سمت بدن دارید فوراً با ۱۱۵ تماس بگیرید؛ در غیر این صورت چند دقیقه استراحت کنید، دوباره اندازه بگیرید و با پزشک تماس بگیرید";bad=true}
+else if(s>=140||d>=90)c="بالا (در محدودهٔ فشار خون بالا)";
+else if(s>=130||d>=80)c="کمی بالاتر از حد مطلوب";
+else if(s>=120)c="کمی بالاتر از نرمال";
+else c="در محدودهٔ مطلوب";
+if(bad)o.className="res bad";
+o.textContent="فشار "+fa(s)+" روی "+fa(d)+": "+c+". برای تصمیم‌گیری، چند نوبت اندازه‌گیری و مشورت با پزشک لازم است."};
+$("fb-go").onclick=function(){
+var v=parseFloat(fx($("fb-v").value)),o=$("fb-out"),c;o.className="res";
+if(!(v>=20&&v<=800)){o.className="res bad";o.textContent="عدد قند را درست وارد کنید (۲۰ تا ۸۰۰).";return}
+if(v<70){c="پایین‌تر از حد معمول. با پزشک مشورت کنید؛ گیجی یا تعریق شدید نیاز به اقدام فوری دارد";o.className="res bad"}
+else if(v<100)c="در محدودهٔ طبیعی";
+else if(v<126)c="در محدودهٔ پیش‌دیابت";
+else c="در محدودهٔ دیابت؛ تشخیص نیاز به تکرار آزمایش و تأیید پزشک دارد";
+o.textContent="قند ناشتای "+fa(v)+": "+c+". این تفسیر تشخیص پزشکی نیست."};
+var r=document.documentElement,tb=$("theme");
+try{var t=localStorage.getItem("th");if(t)r.setAttribute("data-theme",t)}catch(e){}
+tb.onclick=function(){var cur=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=cur==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("th",n)}catch(e){}};
+$("share").onclick=function(){var u=document.querySelector("link[rel=canonical]").href,b=$("share");
+if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent="لینک کپی شد ✓";setTimeout(function(){b.textContent="اشتراک‌گذاری"},2000)})}};
+fetch("/api/status").then(function(r){return r.json()}).then(function(j){var l=$("live"),t=$("live-t");
+if(j.doctorOnline){t.textContent="دکتر هم‌اکنون آنلاین است"}else{l.classList.add("off");t.textContent="دکتر فعلاً آنلاین نیست؛ نوبت رزرو کنید"}}).catch(function(){});
+})();
+(function(){
+var BL=[];
+fetch("/api/availability").then(function(r){return r.json()}).then(function(j){BL=j.blocked||[]}).catch(function(){});
+dt.addEventListener("change",function(){
+var f=document.getElementById("dt-fa"),er=document.getElementById("err");
+if(BL.indexOf(dt.value)>-1){dt.value="";f.textContent="";er.textContent="دکتر در این تاریخ در دسترس نیست. تاریخ دیگری انتخاب کنید.";return}
+er.textContent="";
+f.textContent=dt.value?new Intl.DateTimeFormat("fa-IR-u-ca-persian",{dateStyle:"full"}).format(new Date(dt.value+"T12:00:00")):""});
+fetch("/api/reviews").then(function(r){return r.json()}).then(function(v){
+var c=document.getElementById("revs");if(!v.length)return;c.textContent="";
+v.forEach(function(x){var d=document.createElement("div");d.className="rev";
+var s=document.createElement("div");s.className="st";s.textContent="★".repeat(x.rating)+"☆".repeat(5-x.rating);
+var p=document.createElement("p");p.textContent=x.text;var m=document.createElement("small");m.textContent=x.name;
+d.append(s,p,m);c.append(d)})}).catch(function(){});
+})();
+(function(){
+var $=function(i){return document.getElementById(i)};
+fetch("/api/specialties").then(function(r){return r.json()}).then(function(L){
+var s=$("sp"),first=-1;s.textContent="";window.SPECS=L;
+L.forEach(function(x,i){var o=document.createElement("option");o.value=x.id;o.textContent=x.name+(x.enabled?"":" (به‌زودی)");o.disabled=!x.enabled;s.append(o);if(x.enabled&&first<0)first=i});
+if(first>=0)s.selectedIndex=first}).catch(function(){});
+fetch("/api/ai/status").then(function(r){return r.json()}).then(function(j){if(j.enabled)$("ai").classList.remove("hide")}).catch(function(){});
+var H=[];
+function add(t,w){var d=document.createElement("div");d.className="ai-m "+w;d.textContent=t;$("ai-log").append(d);$("ai-log").scrollTop=1e6}
+add("سلام! مشکل یا علائمتان را بنویسید. چند سؤال می‌پرسم و تخصص مناسب را پیشنهاد می‌دهم.","b");
+function offer(j){var L=window.SPECS||[],sp=L.filter(function(x){return x.id===j.specialty})[0],a=$("ai-act");a.textContent="";a.classList.remove("hide");
+if(!sp||!sp.enabled){a.textContent="پزشک این تخصص هنوز در سایت فعال نیست"+(sp?" ("+sp.name+")":"")+".";return}
+var b=document.createElement("button");b.type="button";b.className="btn";b.textContent="ثبت ویزیت با "+sp.name;
+b.onclick=function(){$("sp").value=sp.id;$("d").value=j.summary||"";$("book").scrollIntoView({behavior:"smooth"})};a.append(b)}
+function send(){var t=$("ai-in").value.trim();if(!t)return;$("ai-in").value="";add(t,"u");H.push({role:"user",content:t});
+var b=$("ai-go");b.disabled=true;
+fetch("/api/ai/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:H.slice(-12)})})
+.then(function(r){return r.json()}).then(function(j){b.disabled=false;
+if(!j.reply){add(j.error&&j.error!=="ai-failed"&&j.error!=="ai-disabled"?j.error:"در حال حاضر دستیار در دسترس نیست. می‌توانید مستقیماً فرم نوبت را پر کنید.","b");return}
+add(j.reply,"b");H.push({role:"assistant",content:j.reply});if(j.ready&&j.specialty)offer(j)})
+.catch(function(){b.disabled=false;add("خطا در ارتباط. دوباره تلاش کنید.","b")})}
+$("ai-go").onclick=send;
+$("ai-in").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();send()}});
+})();
+pick(0);
+</script>
+<script>
+(function(){
+const $ = id => document.getElementById(id);
+const show = (id, on) => $(id).classList.toggle('hide', !on);
+function mk(tag, txt, cls) { const e = document.createElement(tag); if (txt != null) e.textContent = txt; if (cls) e.className = cls; return e; }
+let me, ws, pc, stream, ice, wantKind = 'voice', pendingInc = null, mode = 'pass', step = 1;
+
+async function api(p, b) {
+  const r = await fetch(p, { method: b ? 'POST' : 'GET', headers: { 'Content-Type': 'application/json' }, body: b ? JSON.stringify(b) : undefined });
+  return { ok: r.ok, ...(await r.json().catch(() => ({}))) };
+}
+
+// ---------- ورود و ثبت‌نام ----------
+const tabs = document.querySelectorAll('.tabs button');
+function setMode(m) {
+  mode = m; step = 1;
+  tabs.forEach(b => b.classList.toggle('on', b.dataset.m === m));
+  show('name', m === 'reg'); show('pass', m !== 'otp'); show('code', false); show('dev', false);
+  $('aerr').textContent = '';
+  $('go').textContent = m === 'pass' ? 'ورود' : 'دریافت کد';
+  $('pass').autocomplete = m === 'reg' ? 'new-password' : 'current-password';
+}
+tabs.forEach(b => b.onclick = () => setMode(b.dataset.m));
+setMode('otp');
+if(location.hash==='#reg')setMode('reg');else if(location.hash==='#pass')setMode('pass');
+
+function toReg(msg, haveCode) {
+  mode = 'reg'; step = haveCode ? 2 : 1;
+  tabs.forEach(t => t.classList.toggle('on', t.dataset.m === 'reg'));
+  show('name', true); show('pass', true); show('code', haveCode);
+  $('pass').autocomplete = 'new-password'; $('go').textContent = 'ثبت‌نام';
+  $('aerr').textContent = msg;
+}
+$('go').onclick = async () => {
+  const err = t => $('aerr').textContent = t, phone = $('phone').value;
+  err('');
+  let r;
+  if (mode === 'pass') r = await api('/api/login', { phone, password: $('pass').value });
+  else if (step === 1) {
+    if (mode === 'reg') {
+      if ($('name').value.trim().length < 2) return err('نام را وارد کنید.');
+      if ($('pass').value.length < 8) return err('رمز عبور باید حداقل ۸ کاراکتر باشد.');
+    }
+    r = await api('/api/otp/request', { phone, purpose: mode === 'reg' ? 'register' : 'login' });
+    if (!r.ok) return err(r.error || 'خطا');
+    if (r.skip && mode === 'otp') return toReg('کد پیامکی برای این شماره فعال نیست؛ نام و رمز عبور را وارد کنید و «ثبت‌نام» را بزنید.', false);
+    if (r.skip) { r = await api('/api/register', { phone, name: $('name').value, password: $('pass').value }); if (!r.ok) return err(r.error || 'خطا'); return start(); }
+    step = 2; show('code', true); $('code').focus();
+    $('go').textContent = mode === 'reg' ? 'ثبت‌نام' : 'ورود';
+    if (r.devCode) { $('dev').textContent = 'کد آزمایشی: ' + r.devCode; show('dev', true); }
+    return;
+  } else if (mode === 'otp') { r = await api('/api/otp/verify', { phone, code: $('code').value }); if (!r.ok && r.register) return toReg(r.error, true); }
+  else r = await api('/api/register', { phone, code: $('code').value, name: $('name').value, password: $('pass').value });
+  if (!r.ok) return err(r.error || 'خطا');
+  start();
+};
+$('out').onclick = async () => { await api('/api/logout', {}); location.reload(); };
+
+async function refreshMe() {
+  const m = await api('/api/me');
+  if (!m.ok) return false;
+  me = m; show('followChat', !!m.chatAllowed && m.role === 'patient');
+  $('creds').textContent = `ویزیت‌های خریداری‌شده: صوتی ${m.credits.phone} · تصویری ${m.credits.video} · پیامی ${m.credits.chat}`;
+  return true;
+}
+async function start() {
+  if (!await refreshMe()) return;
+  ice = (await api('/api/config')).iceServers;
+  show('login', false); show('lobby', true);
+  $('who').textContent = me.role === 'doctor' ? `پنل دکتر · ${me.name}` : `خوش آمدید ${me.name}`;
+  show('patient', me.role === 'patient'); show('doctor', me.role === 'doctor');
+  document.querySelector('.box').classList.toggle('wide', me.role === 'doctor');
+  if (me.role === 'patient') loadMine(); else initDoctor();
+  const p = new URLSearchParams(location.search).get('pay');
+  if (p) {
+    const t = { ok: 'پرداخت موفق بود. اکنون می‌توانید با دکتر تماس بگیرید.', fail: 'پرداخت انجام نشد یا لغو شد.', check: 'پرداخت شما در حال بررسی است. چند دقیقه بعد دوباره وارد این صفحه شوید.' }[p];
+    if (t) { $('pay').textContent = t; $('pay').classList.toggle('bad', p === 'fail'); show('pay', true); }
+    history.replaceState(null, '', '/');
+  }
+  connect();
+}
+
+// ---------- اتصال به سرور ----------
+function connect() {
+  ws = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/ws');
+  ws.onmessage = e => onMsg(JSON.parse(e.data));
+  ws.onclose = () => { $('st').textContent = 'اتصال قطع شد. صفحه را تازه کنید.'; $('st').className = 'st off'; };
+}
+const tx = o => ws.send(JSON.stringify(o));
+
+function onMsg(m) {
+  if (m.type === 'presence') renderUsers(m.users);
+  else if (m.type === 'doctor') {
+    $('st').textContent = m.online ? 'دکتر آنلاین است' : 'دکتر در حال حاضر آنلاین نیست';
+    $('st').className = 'st' + (m.online ? '' : ' off');
+  }
+  else if (m.type === 'incoming') {
+    pendingInc = m; $('incT').textContent = `تماس ${m.kind === 'video' ? 'تصویری' : 'صوتی'} از ${m.from}`; show('inc', true);
+  }
+  else if (m.type === 'ringing') showCall('در حال زنگ زدن...');
+  else if (m.type === 'accepted') makeOffer();
+  else if (m.type === 'signal') onSignal(m.data);
+  else if (m.type === 'unavailable') {
+    closeCall();
+    $('err2').textContent = { busy: 'طرف مقابل در تماس است.', nocredit: 'برای این نوع تماس، ویزیت خریداری‌شده ندارید. ابتدا ویزیت بخرید.', early: 'زمان ویزیت شما هنوز نرسیده است.' }[m.reason] || 'طرف مقابل آنلاین نیست.';
+  }
+  else if (m.type === 'rejected') { closeCall(); $('err2').textContent = 'تماس رد شد.'; }
+  else if (m.type === 'ended') { closeCall(); refreshMe(); if (me.role === 'patient') loadMine(); }
+}
+
+function renderUsers(users) {
+  $('st').textContent = users.length ? `${users.length} نفر آنلاین` : 'هیچ بیماری آنلاین نیست';
+  $('st').className = 'st' + (users.length ? '' : ' off');
+  const l = $('list'); l.replaceChildren();
+  users.forEach(u => {
+    const d = mk('div', null, 'user'), b = mk('div');
+    const a = mk('button', 'صوتی', 'g'), v = mk('button', 'تصویری');
+    a.onclick = () => call(u.phone, 'voice'); v.onclick = () => call(u.phone, 'video');
+    b.append(a, v); d.append(mk('span', `${u.name} · ${u.phone}`), b); l.append(d);
+  });
+  loadVisits();
+}
+async function loadVisits() {
+  const r = await fetch('/api/doctor/visits'); if (!r.ok) return;
+  const v = await r.json(), l = $('visits'); l.replaceChildren();
+  if (!v.length) return l.append(mk('p', 'هنوز ویزیتی خریداری نشده است.'));
+  v.forEach(o => {
+    const d = mk('div', null, 'vrow');
+    d.append(mk('strong', `${o.name} · ${o.phone}`),
+      mk('span', `${TL[o.type]} · ${o.problem} · ${o.date} ${o.slot} · ${o.status === 'used' ? 'انجام شد' : 'در انتظار'}`));
+    if (o.desc) d.append(mk('em', o.desc));
+    l.append(d);
+  });
+}
+
+// ---------- تماس ----------
+function call(to, kind) { $('err2').textContent = ''; wantKind = kind; tx({ type: 'call', to, kind }); }
+
+$('acc').onclick = async () => {
+  show('inc', false); wantKind = pendingInc.kind;
+  if (!await media()) return tx({ type: 'reject' });
+  mkPc(); showCall('در حال اتصال...'); tx({ type: 'accept' });
+};
+$('rej').onclick = () => { show('inc', false); tx({ type: 'reject' }); };
+$('hang').onclick = () => { tx({ type: 'hangup' }); closeCall(); };
+$('mute').onclick = () => { const t = stream.getAudioTracks()[0]; t.enabled = !t.enabled; $('mute').textContent = t.enabled ? 'قطع صدا' : 'وصل صدا'; };
+
+async function media() {
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: wantKind === 'video' });
+    $('local').srcObject = stream; show('local', wantKind === 'video'); return true;
+  } catch { $('err2').textContent = 'دسترسی به میکروفون/دوربین داده نشد.'; return false; }
+}
+function mkPc() {
+  pc = new RTCPeerConnection({ iceServers: ice });
+  stream.getTracks().forEach(t => pc.addTrack(t, stream));
+  pc.onicecandidate = e => e.candidate && tx({ type: 'signal', data: { ice: e.candidate } });
+  pc.ontrack = e => { $('remote').srcObject = e.streams[0]; $('info').textContent = 'تماس برقرار است'; };
+  pc.onconnectionstatechange = () => { if (['failed', 'disconnected'].includes(pc.connectionState)) $('info').textContent = 'اتصال ضعیف است...'; };
+}
+async function makeOffer() {
+  if (!await media()) return tx({ type: 'hangup' });
+  mkPc();
+  const o = await pc.createOffer(); await pc.setLocalDescription(o);
+  tx({ type: 'signal', data: { sdp: pc.localDescription } });
+}
+async function onSignal(d) {
+  if (!pc) return;
+  if (d.sdp) {
+    await pc.setRemoteDescription(d.sdp);
+    if (d.sdp.type === 'offer') { const a = await pc.createAnswer(); await pc.setLocalDescription(a); tx({ type: 'signal', data: { sdp: pc.localDescription } }); }
+  } else if (d.ice) { try { await pc.addIceCandidate(d.ice); } catch {} }
+}
+function showCall(t) { $('info').textContent = t; show('callv', true); }
+function closeCall() {
+  if (pc) pc.close(); pc = null;
+  if (stream) stream.getTracks().forEach(t => t.stop()); stream = null;
+  $('remote').srcObject = null; show('callv', false); show('inc', false);
+}
+
+// ---------- بیمار: ویزیت‌های من ----------
+const FA = n => n.toLocaleString('fa-IR', { minimumIntegerDigits: 2, useGrouping: false });
+const pdate = (ms, st) => new Intl.DateTimeFormat('fa-IR-u-ca-persian', { dateStyle: st }).format(ms);
+let ticks = [];
+setInterval(() => ticks.forEach(f => f()), 1000);
+function appsBox() {
+  const d = mk('div', null, 'apps');
+  [['تلگرام', 'https://t.me/kio01'], ['ایتا', 'https://eitaa.com/kio01'], ['بله', 'https://ble.ir/kio01']].forEach(([n, u]) => {
+    const a = mk('a', n, 'app'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; d.append(a);
+  });
+  d.append(mk('span', 'آیدی: @kio01', 'aid'));
+  return d;
+}
+async function loadMine() {
+  const r = await fetch('/api/my/visits'); if (!r.ok) return;
+  const v = await r.json(), box = $('myv'); box.replaceChildren(); ticks = [];
+  if (!v.length) return box.append(mk('p', 'هنوز ویزیتی خریداری نکرده‌اید.'));
+  v.forEach(o => {
+    const c = mk('div', null, 'vcard');
+    c.append(mk('strong', `${TL[o.type]} · ${o.problem}`),
+      mk('span', `${o.startAt ? pdate(o.startAt, 'long') : o.date} · ساعت ${o.slot}`));
+    if (o.status === 'paid') {
+      const cd = mk('p', '', 'cd'), b = mk('button', 'صحبت در همین سایت', 'g w');
+      b.onclick = () => o.type === 'chat' ? openChat(null) : call(null, o.type === 'video' ? 'video' : 'voice');
+      c.append(cd, b, mk('p', 'یا صحبت در اپ‌های دیگر:', 'lbl2'), appsBox());
+      ticks.push(() => {
+        const d = (o.startAt || 0) - Date.now();
+        b.disabled = d > 0; b.style.opacity = d > 0 ? .5 : 1;
+        if (d > 0) {
+          const dy = Math.floor(d / 864e5), h = Math.floor(d % 864e5 / 36e5), m = Math.floor(d % 36e5 / 6e4), s = Math.floor(d % 6e4 / 1e3);
+          cd.textContent = 'تا شروع ویزیت: ' + (dy ? dy.toLocaleString('fa-IR') + ' روز و ' : '') + `${FA(h)}:${FA(m)}:${FA(s)}`;
+        } else cd.textContent = 'زمان ویزیت رسیده است؛ می‌توانید وارد شوید.';
+      });
+    } else if (o.reviewed) c.append(mk('p', 'نظر شما ثبت شد. سپاس 🌷', 'info'));
+    else {
+      const st = document.createElement('select');
+      [5, 4, 3, 2, 1].forEach(n => { const op = mk('option', '★'.repeat(n) + '☆'.repeat(5 - n)); op.value = n; st.append(op); });
+      const ta = mk('textarea'); ta.placeholder = 'تجربهٔ خود را بنویسید'; ta.maxLength = 500;
+      const sb = mk('button', 'ثبت نظر', 'w');
+      sb.onclick = async () => {
+        const x = await api('/api/review', { orderId: o.id, rating: st.value, text: ta.value });
+        if (x.ok) c.replaceChildren(mk('p', 'نظر شما ثبت شد و پس از تایید دکتر نمایش داده می‌شود.', 'info')); else $('err2').textContent = x.error || 'خطا';
+      };
+      c.append(mk('p', 'ویزیت انجام شد؛ نظر خود را بنویسید:', 'lbl2'), st, ta, sb);
+    }
+    box.append(c);
+  });
+  ticks.forEach(f => f());
+}
+
+// ---------- دکتر: تقویم و نظرات ----------
+let blocked = new Set();
+const dkey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function initDoctor() {
+  document.querySelectorAll('.dtabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('.dtabs button').forEach(x => x.classList.toggle('on', x === b));
+    ['o', 'c', 'r'].forEach(t => show('t-' + t, t === b.dataset.t));
+    if (b.dataset.t === 'r') loadRevs();
+  });
+  fetch('/api/availability').then(r => r.json()).then(j => { blocked = new Set(j.blocked); drawCal(); });
+  loadThreads();
+}
+function drawCal() {
+  const cal = $('cal'); cal.replaceChildren();
+  const mf = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { month: 'long', year: 'numeric' }),
+    df = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { day: 'numeric' }), wf = new Intl.DateTimeFormat('fa-IR', { weekday: 'short' });
+  let last = '', grid;
+  for (let i = 0; i < 90; i++) {
+    const d = new Date(); d.setDate(d.getDate() + i);
+    const m = mf.format(d);
+    if (m !== last) { last = m; cal.append(mk('h2', m)); grid = mk('div', null, 'days'); cal.append(grid); }
+    const k = dkey(d), b = mk('button', null, 'day' + (blocked.has(k) ? ' blk' : ''));
+    b.append(document.createTextNode(df.format(d)), mk('small', wf.format(d)));
+    b.onclick = async () => { const r = await api('/api/doctor/block', { date: k, blocked: !blocked.has(k) }); if (r.ok) { blocked = new Set(r.blocked); drawCal(); } };
+    grid.append(b);
+  }
+}
+async function loadRevs() {
+  const r = await fetch('/api/doctor/reviews'); if (!r.ok) return;
+  const v = await r.json(), l = $('arevs'); l.replaceChildren();
+  if (!v.length) return l.append(mk('p', 'هنوز نظری ثبت نشده است.'));
+  v.forEach(x => {
+    const d = mk('div', null, 'rv'), row = mk('div', null, 'apps');
+    d.append(mk('strong', `${x.name} · ${'★'.repeat(x.rating)}${'☆'.repeat(5 - x.rating)} · ${x.approved ? 'منتشر شده' : 'در انتظار تایید'}`), mk('p', x.text));
+    const a = mk('button', x.approved ? 'مخفی کن' : 'تایید و نمایش', x.approved ? 'o' : 'g'), del = mk('button', 'حذف', 'r');
+    a.onclick = async () => { await api('/api/doctor/review', { id: x.id, action: x.approved ? 'hide' : 'approve' }); loadRevs(); };
+    del.onclick = async () => { await api('/api/doctor/review', { id: x.id, action: 'delete' }); loadRevs(); };
+    row.append(a, del); d.append(row); l.append(d);
+  });
+}
+
+// ---------- گفتگوی پیامی ----------
+const TL = { phone: 'تماس صوتی', video: 'تماس تصویری', chat: 'گفتگوی پیامی' };
+let chatWith = null, chatTimer = null, chatOpen = false;
+function openChat(phone, title) {
+  chatWith = phone; chatOpen = true; $('chatT').textContent = title || 'گفتگو با دکتر';
+  show('patient', false); show('doctor', false); show('chatp', true);
+  loadChat(); clearInterval(chatTimer); chatTimer = setInterval(loadChat, 4000);
+}
+function closeChat() {
+  chatOpen = false; clearInterval(chatTimer); show('chatp', false);
+  show('patient', me.role === 'patient'); show('doctor', me.role === 'doctor');
+  if (me.role === 'doctor') loadThreads();
+}
+async function loadChat() {
+  const r = await fetch('/api/chat' + (chatWith ? '?with=' + chatWith : '')); if (!r.ok) return;
+  const v = await r.json(), l = $('chatlog'), stick = l.scrollTop + l.clientHeight >= l.scrollHeight - 40;
+  l.replaceChildren();
+  if (!v.length) l.append(mk('p', 'هنوز پیامی نیست.'));
+  v.forEach(m => l.append(mk('div', m.t, 'cm ' + (m.mine ? 'me' : 'th'))));
+  if (stick) l.scrollTop = l.scrollHeight;
+}
+async function sendChat() {
+  const t = $('chatin').value.trim(); if (!t) return; $('chatin').value = '';
+  const r = await api('/api/chat', { to: chatWith, text: t });
+  if (r.ok) loadChat(); else $('err2').textContent = r.error || 'خطا';
+}
+$('chatsend').onclick = sendChat; $('chatback').onclick = closeChat; $('followChat').onclick = () => openChat(null);
+$('chatin').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); sendChat(); } });
+async function loadThreads() {
+  const r = await fetch('/api/doctor/threads'); if (!r.ok) return;
+  const v = await r.json(), l = $('threads'); l.replaceChildren();
+  if (!v.length) return l.append(mk('p', 'هنوز پیامی نیامده است.'));
+  v.forEach(x => {
+    const b = mk('button', `${x.name} · ${x.phone}${x.fromPatient ? ' ●' : ''} — ${x.last}`, 'o w'); b.style.marginBottom = '6px';
+    b.onclick = () => openChat(x.phone, x.name || x.phone); l.append(b);
+  });
+}
+setInterval(() => { if (me && me.role === 'doctor' && !chatOpen) loadThreads(); }, 10000);
+
+let started = false;
+function openApp(m) { $('appv').classList.add('open'); if (m) setMode(m); if (!started) { started = true; start(); } }
+window.openApp = openApp;
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); openApp(o.dataset.open); return; }
+  const c = e.target.closest('.closeapp'); if (c) { if (c.getAttribute('href') === '#top') e.preventDefault(); $('appv').classList.remove('open'); }
+});
+if (new URLSearchParams(location.search).get('pay')) openApp();
+else fetch('/api/me').then(r => { if (r.ok) { started = true; start(); } });
+
+})();
+</script>
 </body>
 </html>
